@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MS Battery Alert</string>
+    <string name="subtitle">Smart Low Battery Warning</string>
+
+    <string name="percent_format">%1$d%%</string>
+    <string name="current_battery">Current Battery: %1$d%% (%2$s)</string>
+    <string name="charging">Charging</string>
+    <string name="discharging">Discharging</string>
+
+    <string name="overlay_granted">Overlay Permission: Granted</string>
+    <string name="overlay_not_granted">Overlay Permission: Not Granted</string>
+    <string name="status_running">Monitoring Status: Running</string>
+    <string name="status_stopped">Monitoring Status: Stopped</string>
+    <string name="grant_overlay_first">Please grant Overlay Permission first.</string>
+
+    <string name="btn_grant_permission">Grant Overlay Permission</string>
+    <string name="btn_start">Start Monitoring</string>
+    <string name="btn_stop">Stop Monitoring</string>
+
+    <string name="overlay_heading">LOW BATTERY WARNING</string>
+    <string name="overlay_message">Please connect charger</string>
+
+    <string name="channel_name">Battery Monitoring</string>
+    <string name="notification_title">MS Battery Alert is active</string>
+    <string name="notification_text">Monitoring battery level</string>
+</resources>
